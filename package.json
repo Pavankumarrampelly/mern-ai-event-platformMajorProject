@@ -1,0 +1,26 @@
+{
+  "name": "mern-ai-event-platform",
+  "version": "1.0.0",
+  "description": "MERN Stack Event Management Platform with AI/ML Integration",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm start",
+    "client": "cd frontend && npm start",
+    "install-deps": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\""
+  },
+  "keywords": [
+    "MERN",
+    "AI",
+    "ML",
+    "Event Management",
+    "React",
+    "Node.js",
+    "MongoDB"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
